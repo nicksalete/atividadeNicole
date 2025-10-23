@@ -1,0 +1,10 @@
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\bin\Debug\atividadeNicole.exe.config
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\bin\Debug\atividadeNicole.exe
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\bin\Debug\atividadeNicole.pdb
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\obj\Debug\atividadeNicole.csproj.AssemblyReference.cache
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\obj\Debug\atividadeNicole.Form1.resources
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\obj\Debug\atividadeNicole.Properties.Resources.resources
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\obj\Debug\atividadeNicole.csproj.GenerateResource.cache
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\obj\Debug\atividadeNicole.csproj.CoreCompileInputs.cache
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\obj\Debug\atividadeNicole.exe
+C:\Users\ALUNO\Desktop\atividadeNicole\atividadeNicole\atividadeNicole\obj\Debug\atividadeNicole.pdb

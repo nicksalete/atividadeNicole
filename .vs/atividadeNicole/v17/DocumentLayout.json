@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ALUNO\\Desktop\\atividadeNicole\\atividadeNicole\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB3D8581-75F6-453D-9DDE-F47F5F463D2D}|atividadeNicole\\atividadeNicole.csproj|c:\\users\\aluno\\desktop\\atividadenicole\\atividadenicole\\atividadenicole\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AB3D8581-75F6-453D-9DDE-F47F5F463D2D}|atividadeNicole\\atividadeNicole.csproj|solutionrelative:atividadenicole\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB3D8581-75F6-453D-9DDE-F47F5F463D2D}|atividadeNicole\\atividadeNicole.csproj|c:\\users\\aluno\\desktop\\atividadenicole\\atividadenicole\\atividadenicole\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB3D8581-75F6-453D-9DDE-F47F5F463D2D}|atividadeNicole\\atividadeNicole.csproj|solutionrelative:atividadenicole\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 328,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ALUNO\\Desktop\\atividadeNicole\\atividadeNicole\\atividadeNicole\\Form1.cs",
+              "RelativeDocumentMoniker": "atividadeNicole\\Form1.cs",
+              "ToolTip": "C:\\Users\\ALUNO\\Desktop\\atividadeNicole\\atividadeNicole\\atividadeNicole\\Form1.cs",
+              "RelativeToolTip": "atividadeNicole\\Form1.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAA5wFkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:59:05.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ALUNO\\Desktop\\atividadeNicole\\atividadeNicole\\atividadeNicole\\Form1.cs",
+              "RelativeDocumentMoniker": "atividadeNicole\\Form1.cs",
+              "ToolTip": "C:\\Users\\ALUNO\\Desktop\\atividadeNicole\\atividadeNicole\\atividadeNicole\\Form1.cs [Design]",
+              "RelativeToolTip": "atividadeNicole\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:56:20.962Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 72,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
